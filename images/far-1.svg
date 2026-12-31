@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 184">
+  <title>FAR-1 input and output modalities</title>
+  <rect width="360" height="184" rx="10" fill="#112838"/>
+  <g stroke="#86d8d0" stroke-width="1.6" fill="none">
+    <path d="M56 52v40h248V52M180 52v40M95 132V92m170 0v40"/>
+    <path d="M51 58l5-6 5 6m114 0 5-6 5 6m114 0 5-6 5 6M90 126l5 6 5-6m160 0 5 6 5-6"/>
+  </g>
+  <rect x="121" y="67" width="118" height="50" rx="7" fill="#86d8d0"/>
+  <g text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="white">
+    <text x="180" y="100" font-weight="bold" font-size="24" fill="#112838">FAR-1</text>
+    <text x="56" y="38">Text</text><text x="180" y="38">Images</text><text x="304" y="38">Depth</text>
+    <text x="95" y="158">Segmentation</text><text x="265" y="158">Robot actions</text>
+  </g>
+</svg>

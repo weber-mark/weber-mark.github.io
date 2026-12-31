@@ -1,806 +1,243 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', 'UA-7580334-2');
-  </script>
-
-  <title>Mark Weber</title>
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css">
-  <link rel="stylesheet" href="./projects/static/css/index.css">
-
-  <meta name="author" content="Mark Weber">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
-  <link rel="stylesheet" type="text/css" href="css/style.css">
-  <link rel="icon" type="image/png" href="images/favicon.ico">
-
-  <link rel="stylesheet" href="./projects/static/css/bulma.min.css">
-  <link rel="stylesheet" href="./projects/static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="./projects/static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="./projects/static/css/fontawesome.all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="./projects/static/js/fontawesome.all.min.js"></script>
-  <script src="./projets/static/js/bulma-carousel.min.js"></script>
-  <script src="./projects/static/js/bulma-slider.min.js"></script>
-  <script src="./projects/static/js/index.js"></script>
+  <title>Mark Weber · Computer Vision and Robotics</title>
+  <meta name="description" content="Mark Weber, Member of Technical Staff at Amazon FAR. Research on visual perception, multimodal tokenization and generative models for robotics.">
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-
 <body>
-  <nav class="navbar" role="navigation" aria-label="main navigation">
-    <div class="navbar-brand">
-      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-      </a>
-    </div>
-    <div class="navbar-menu">
-      <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
-        <a class="navbar-item" href="https://weber-mark.github.io/">
-          <span class="icon">
-            <i class="fas fa-home"></i>
-          </span>
-        </a>
-
-        <div class="navbar-item has-dropdown is-hoverable">
-          <a class="navbar-link">
-            More Research
-          </a>
-          <div class="navbar-dropdown">
-            <a class="navbar-item" href="https://far.amazon/blog/far-1-base/">
-              FAR-1
-            </a>
-            <a class="navbar-item" href="https://weber-mark.github.io/projects/maskbit.html">
-              MaskBit
-            </a>
-            <a class="navbar-item" href="https://yucornetto.github.io/projects/titok.html">
-              TiTok
-            </a>
-            <a class="navbar-item" href="https://codalab.lisn.upsaclay.fr/competitions/2882">
-              DynamicEarthNet
-            </a>
-            <a class="navbar-item" href="https://mehmetaygun.github.io/4DPLS.html">
-              4D-PLS
-            </a>
-            <a class="navbar-item" href="https://github.com/google-research/deeplab2">
-              DeepLab2
-            </a>
-          </div>
+  <header>
+    <a class="brand" href="#about">Mark Weber</a>
+    <nav aria-label="Main">
+      <a href="#highlights">Highlights</a>
+      <a href="#publications">Publications</a>
+      <a href="#workshops">Workshops</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about" aria-label="About">
+      <img class="portrait" src="images/mark-weber.jpg" width="640" height="640" alt="Mark Weber">
+      <div>
+        <h1>Mark Weber</h1>
+        <p>I’m a Member of Technical Staff at <a href="https://far.amazon/">Amazon Frontier AI &amp; Robotics</a>,
+          where I work on foundation models for robotics, focusing on multimodal perception, tokenization, and reinforcement learning.</p>
+        <p>My research spans visual perception and generation. I’ve explored different ways of representing visual modalities as token sequences
+          and generating images from these representations. I’ve also worked on a range of segmentation and tracking tasks to improve visual scene understanding.</p>
+        <p>My PhD advisors at the Technical University of Munich were
+          <a href="https://research.nvidia.com/labs/dvl/">Laura Leal-Taixé</a> and
+          <a href="https://cvg.cit.tum.de/members/cremers">Daniel Cremers</a>.
+          During my PhD, I spent over two years as a research intern at Google and <a href="https://seed.bytedance.com/en/">ByteDance Seed</a>,
+          working with <a href="http://liangchiehchen.com">Liang-Chieh Chen</a>.</p>
+        <p>I earned my bachelor’s and master’s degrees at RWTH Aachen University, where I worked with
+          <a href="https://www.vision.rwth-aachen.de">Professor Bastian Leibe</a> and
+          <a href="https://aljosaosep.github.io">Dr. Aljoša Ošep</a>.</p>
+        <div class="links">
+          <a id="email" hidden>Email</a>
+          <noscript>work [at] weber-sindorf [dot] de</noscript>
+          <script>
+            const email = document.getElementById('email');
+            email.href = 'mailto:' + ['work', 'weber-sindorf.de'].join('@');
+            email.hidden = false;
+          </script>
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=cosw7moAAAAJ">Google Scholar</a>
+          <a href="https://www.linkedin.com/in/weber-mark/">LinkedIn</a>
+          <a href="https://x.com/_M_Weber">X</a>
         </div>
       </div>
-
-    </div>
-  </nav>
-
-
-  <table
-    style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-    <tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-          <table
-            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr style="padding:0px">
-                <td style="padding:2.5%;width:63%;vertical-align:middle">
-                  <p style="text-align:center">
-                    <name>Mark Weber</name>
-                  </p>
-
-                  <p>I am a Research Scientist at Amazon Frontier AI & Robotics (FAR) working on foundational
-                    models. Before that, I was a PhD Student at the Technical University Munich and a member of the <a
-                      href="https://dvl.in.tum.de">Dynamic Vision and Learning Group</a> as well as the <a
-                      href="https://cvg.cit.tum.de">Computer Vision Group</a>. My advisors were Professor <a
-                      href="https://research.nvidia.com/labs/dvl/">Laura Leal-Taixé</a> and Professor <a
-                      href="https://cvg.cit.tum.de/members/cremers">Daniel Cremers</a>.
-                  </p>
-                  <p>During my PhD I did several research internships. I spend 9 month doing research at Google and 9
-                    month doing research at <a href="https://seed.bytedance.com/en/">ByteDance Seed</a> (TikTok), both
-                    under the supervision of
-                    <a href="http://liangchiehchen.com">Liang-Chieh Chen</a>. As well as 7 additional month of research
-                    also at ByteDance Seed.
-                  </p>
-                  <p>Before that, I obtained my Bachelor and Master degree at the RWTH Aachen Univeristy, where I worked
-                    with <a href="https://aljosaosep.github.io">Dr. Aljosa Osep</a> and <a
-                      href="https://www.vision.rwth-aachen.de">Professor Bastian Leibe</a>.
-                  </p>
-                  <p style="text-align:center">
-                    <a href="mailto:work at weber-sindorf.de">Email</a> &nbsp/&nbsp
-                    <a href="https://scholar.google.com/citations?hl=en&user=cosw7moAAAAJ">Google Scholar</a>
-                    &nbsp/&nbsp
-                    <a href="https://www.linkedin.com/in/weber-mark/">LinkedIn</a> &nbsp/&nbsp
-                    <a href="https://x.com/_M_Weber">Twitter</a>
-                  </p>
-                  <!-- </td>
-            <td style="padding:2.5%;width:40%;max-width:40%">
-              <a href="images/QihangYu.jpg"><img style="width:100%;max-width:100%;border-radius:50%" alt="profile photo" src="images/QihangYu.jpg" class="hoverZoomLink"></a>
-            </td> -->
-              </tr>
-            </tbody>
-          </table>
-
-          <table
-            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:100%;vertical-align:middle">
-                  <heading>Research</heading>
-                  <p>
-                    My research interests lie in multi-modal tokenization, generative modeling and scene understanding.
-                    Please refer to my <a href="https://scholar.google.com/citations?hl=en&user=cosw7moAAAAJ">Google
-                      Scholar</a> for a usual up2date list of publications.
-                  </p>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-          <table
-            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:100%;vertical-align:middle">
-                  <heading>Highlights</heading>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-          <table
-            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:middle">
-                  <a href="https://far.amazon/blog/far-1-base/" aria-label="FAR-1 blog post"
-                    style="display:block;text-align:center;padding:24px 0;background:#101d31;color:white;border-radius:6px">
-                    <span style="font-size:32px;font-weight:700;letter-spacing:2px">FAR<span style="color:#ffae42">-1</span></span>
-                    <br>
-                    <span style="font-size:12px;letter-spacing:2px">AMAZON FAR</span>
-                  </a>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:middle">
-                  <p>
-                    <a href="https://arxiv.org/abs/2612.06623">
-                      <papertitle>FAR-1: a robotics-native omni-model</papertitle>
-                    </a>
-                    <br>
-                    FAR Technical Staff (including <strong>Mark Weber</strong>)
-                    <br>
-                    <em>Technical Report</em>, 2026
-                  </p>
-                  <div class="paper">
-                    <a href="https://arxiv.org/pdf/2612.06623">paper</a> &nbsp;/&nbsp;
-                    <a href="https://far.amazon/blog/far-1-base/">blog post</a>
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/yu2024an.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/pdf/2406.07550">
-                      <papertitle>An Image is Worth 32 Tokens for Reconstruction and Generation</papertitle>
-                    </a>
-                    <br>
-                    Qihang Yu*,
-                    <strong>Mark Weber*</strong>,
-                    Xueqing Deng,
-                    Xiaohui Shen,
-                    Daniel Cremers,
-                    Liang-Chieh Chen
-                    <br>
-                    <em>NeurIPS</em>, 2024
-                    <br>
-                  </p>
-                  <div class="paper" id="yu2024an">
-                    <a href="https://arxiv.org/pdf/2406.07550">paper</a> &nbsp/&nbsp
-                    <a href="https://yucornetto.github.io/projects/titok.html">project page</a> &nbsp/&nbsp
-                    <a href="https://www.golem.de/news/titok-ein-bild-braucht-40-bytes-statt-196-608-2406-186142.html">media
-                      (German)</a>
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/weber2024tmlr.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/abs/2409.16211">
-                      <papertitle>Embedding-free Image Generation via Bit Tokens</papertitle>
-                    </a>
-                    <br>
-                    <strong>Mark Weber</strong>,
-                    Lijun Yu,
-                    Xueqing Deng,
-                    Qihang Yu,
-                    Xiaohui Shen,
-                    Daniel Cremers,
-                    Liang-Chieh Chen
-                    <br>
-                    <em>TMLR, <strong>featured & reproducibility certifications</strong></em>, 2024
-                    <br>
-                  </p>
-                  <div class="paper" id="weber2024maskbit">
-                    <a href="https://arxiv.org/abs/2409.16211">paper</a> &nbsp/&nbsp
-                    <a href="https://weber-mark.github.io/projects/maskbit.html">project page</a>
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/weber_2021_step.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/pdf/2102.11859.pdf">
-                      <papertitle>STEP: Segmenting and Tracking Every Pixel</papertitle>
-                    </a>
-                    <br>
-                    <strong>Mark Weber</strong>,
-                    Jun Xie,
-                    Maxwell Collins,
-                    Yukun Zhu,
-                    Paul Voigtlaender,
-                    Hartwig Adam,
-                    Bradley Green,
-                    Andreas Geiger,
-                    Bastian Leibe,
-                    Daniel Cremers,
-                    Aljosa Osep,
-                    Laura Leal-Taixe,
-                    Liang-Chieh Chen
-                    <br>
-                    <em>NeurIPS Track on Datasets and Benchmarks</em>, 2021
-                    <br>
-                  </p>
-                  <div class="paper" id="weberNeurIPS2021">
-                    <a href="https://arxiv.org/pdf/2102.11859.pdf">paper</a>
-                    <!-- <a href="https://yucornetto.github.io/projects/titok.html">project page</a> -->
-                  </div>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-          <table
-            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:100%;vertical-align:middle">
-                  <heading>All</heading>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-
-          <table
-            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:middle">
-                  <a href="https://far.amazon/blog/far-1-base/" aria-label="FAR-1 blog post"
-                    style="display:block;text-align:center;padding:24px 0;background:#101d31;color:white;border-radius:6px">
-                    <span style="font-size:32px;font-weight:700;letter-spacing:2px">FAR<span style="color:#ffae42">-1</span></span>
-                    <br>
-                    <span style="font-size:12px;letter-spacing:2px">AMAZON FAR</span>
-                  </a>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:middle">
-                  <p>
-                    <a href="https://arxiv.org/abs/2612.06623">
-                      <papertitle>FAR-1: a robotics-native omni-model</papertitle>
-                    </a>
-                    <br>
-                    FAR Technical Staff (including <strong>Mark Weber</strong>)
-                    <br>
-                    <em>Technical Report</em>, 2026
-                  </p>
-                  <div class="paper">
-                    <a href="https://arxiv.org/pdf/2612.06623">paper</a> &nbsp;/&nbsp;
-                    <a href="https://far.amazon/blog/far-1-base/">blog post</a>
-                  </div>
-                </td>
-              </tr>
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/hannan2025svag.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/pdf/2510.13016">
-                      <papertitle>SVAG-Bench: A Large-Scale Benchmark for Multi-Instance Spatio-temporal Video Action
-                        Grounding</papertitle>
-                    </a>
-                    <br>
-                    Tanveer Hannan,
-                    Shuaicong Wu,
-                    <strong>Mark Weber</strong>,
-                    Suprosanna Shit,
-                    Jindong Gu,
-                    Rajat Koner,
-                    Aljoša Ošep,
-                    Laura Leal-Taixé,
-                    Thomas Seidl
-                    <br>
-                    <em>Preprint</em>, 2025
-                    <br>
-                  </p>
-                  <div class="paper" id="hannan2025arxiv">
-                    <a href="https://arxiv.org/pdf/2510.13016">paper</a> &nbsp/&nbsp
-                    <a href="https://github.com/Shuaicong97/SVAGEval">eval code</a>
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/nguyen2025paradox.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://openreview.net/pdf?id=q9r2DzPgiM">
-                      <papertitle>The Diashow Paradox: Stronger 3D-Aware Representations Emerge from Image Sets, Not
-                        Videos
-                      </papertitle>
-                    </a>
-                    <br>
-                    Nguyen Tien Duc,
-                    Anna Sonnweber,
-                    <strong>Mark Weber</strong>,
-                    Nikita Araslanov,
-                    Daniel Cremers
-                    <br>
-                    <em>Structural Priors for Vision Workshop at ICCV'25</em>, 2025
-                    <br>
-                  </p>
-                  <div class="paper" id="nguyen2025paradox">
-                    <a href="https://openreview.net/pdf?id=q9r2DzPgiM">paper</a>
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/weber2024tmlr.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/abs/2409.16211">
-                      <papertitle>Embedding-free Image Generation via Bit Tokens</papertitle>
-                    </a>
-                    <br>
-                    <strong>Mark Weber</strong>,
-                    Lijun Yu,
-                    Xueqing Deng,
-                    Qihang Yu,
-                    Xiaohui Shen,
-                    Daniel Cremers,
-                    Liang-Chieh Chen
-                    <br>
-                    <em>TMLR, <strong>featured & reproducibility certifications</strong></em>, 2024
-                    <br>
-                  </p>
-                  <div class="paper" id="weber2024maskbit">
-                    <a href="https://arxiv.org/abs/2409.16211">paper</a> &nbsp/&nbsp
-                    <a href="https://weber-mark.github.io/projects/maskbit.html">project page</a>
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/yu2024an.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/pdf/2406.07550">
-                      <papertitle>An Image is Worth 32 Tokens for Reconstruction and Generation</papertitle>
-                    </a>
-                    <br>
-                    Qihang Yu*,
-                    <strong>Mark Weber*</strong>,
-                    Xueqing Deng,
-                    Xiaohui Shen,
-                    Daniel Cremers,
-                    Liang-Chieh Chen
-                    <br>
-                    <em>NeurIPS</em>, 2024
-                    <br>
-                  </p>
-                  <div class="paper" id="yu2024an">
-                    <a href="https://arxiv.org/pdf/2406.07550">paper</a> &nbsp/&nbsp
-                    <a href="https://yucornetto.github.io/projects/titok.html">project page</a> &nbsp/&nbsp
-                    <a href="https://www.golem.de/news/titok-ein-bild-braucht-40-bytes-statt-196-608-2406-186142.html">media
-                      (German)</a>
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/yang2024eccv.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/abs/2408.16478">
-                      <papertitle>MICDrop: Masking Image and Depth Features via Complementary Dropout for
-                        Domain-Adaptive
-                        Semantic Segmentation</papertitle>
-                    </a>
-                    <br>
-                    Linyan Yang,
-                    Lukas Hoyer,
-                    <strong>Mark Weber</strong>,
-                    Tobias Fischer,
-                    Dengxin Dai,
-                    Laura Leal-Taixé,
-                    Daniel Cremers,
-                    Mark Pollefeys,
-                    Luc Van Gool
-                    <br>
-                    <em>ECCV</em>, 2024
-                    <br>
-                  </p>
-                  <div class="paper" id="yang2024eccv">
-                    <a href="https://arxiv.org/abs/2408.16478">paper</a> &nbsp/&nbsp
-                    <a href="https://ly-muc.github.io/micdrop_project/">project page</a>
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/dynnet_cvpr2022.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/pdf/2203.12560.pdf">
-                      <papertitle>DynamicEarthNet: Daily Multi-Spectral Satellite Dataset for Semantic Change
-                        Segmentation
-                      </papertitle>
-                    </a>
-                    <br>
-                    Aysim Toker*,
-                    Lukas Kondmann*,
-                    <strong>Mark Weber</strong>,
-                    Marvin Eisenberger,
-                    Andrés Camero,
-                    Jingliang Hu,
-                    Ariadna Pregel Hoderlein,
-                    Çağlar Şenaras,
-                    Timothy Davis,
-                    Daniel Cremers,
-                    Giovanni Marchisio,
-                    Xiao Xiang Zhu,
-                    Laura Leal-Taixé
-                    <br>
-                    <em>CVPR</em>, 2022
-                    <br>
-                  </p>
-                  <div class="paper" id="toker2022cvpr">
-                    <a href="https://arxiv.org/pdf/2203.12560.pdf">paper</a> &nbsp/&nbsp
-                    <a href="https://codalab.lisn.upsaclay.fr/competitions/2882">project page</a>
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/weber_2021_step.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/pdf/2102.11859.pdf">
-                      <papertitle>STEP: Segmenting and Tracking Every Pixel</papertitle>
-                    </a>
-                    <br>
-                    <strong>Mark Weber</strong>,
-                    Jun Xie,
-                    Maxwell Collins,
-                    Yukun Zhu,
-                    Paul Voigtlaender,
-                    Hartwig Adam,
-                    Bradley Green,
-                    Andreas Geiger,
-                    Bastian Leibe,
-                    Daniel Cremers,
-                    Aljosa Osep,
-                    Laura Leal-Taixe,
-                    Liang-Chieh Chen
-                    <br>
-                    <em>NeurIPS Track on Datasets and Benchmarks</em>, 2021
-                    <br>
-                  </p>
-                  <div class="paper" id="weberNeurIPS2021">
-                    <a href="https://arxiv.org/pdf/2102.11859.pdf">paper</a>
-                    <!-- <a href="https://yucornetto.github.io/projects/titok.html">project page</a> -->
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/weber_2021_deeplab.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/pdf/2106.09748.pdf">
-                      <papertitle>DeepLab2: A TensorFlow Library for Deep Labeling</papertitle>
-                    </a>
-                    <br>
-                    <strong>Mark Weber*</strong>,
-                    Huiyu Wang*,
-                    Siyuan Qiao*,
-                    Jun Xie,
-                    Maxwell D. Collins,
-                    Yukun Zhu,
-                    Liangzhe Yuan,
-                    Dahun Kim,
-                    Qihang Yu,
-                    Daniel Cremers,
-                    Laura Leal-Taixe,
-                    Alan L. Yuille,
-                    Florian Schroff,
-                    Hartwig Adam,
-                    Liang-Chieh Chen
-                    <br>
-                    <em>Tech report</em>, arXiv
-                    <br>
-                  </p>
-                  <div class="paper" id="deeplab2_2021">
-                    <a href="https://arxiv.org/pdf/2106.09748.pdf">paper</a> &nbsp/&nbsp
-                    <a href="https://github.com/google-research/deeplab2">project page</a>
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/ayguenCVPR21.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/pdf/2102.12472">
-                      <papertitle>4D Panoptic LiDAR Segmentation</papertitle>
-                    </a>
-                    <br>
-                    Mehmet Aygun,
-                    Aljosa Osep,
-                    <strong>Mark Weber</strong>,
-                    Maxim Maximov,
-                    Cyrill Stachniss,
-                    Jens Behley,
-                    Laura Leal-Taixé
-                    <br>
-                    <em>CVPR</em>, 2021
-                    <br>
-                  </p>
-                  <div class="paper" id="lidar2021">
-                    <a href="https://arxiv.org/pdf/2102.12472">paper</a> &nbsp/&nbsp
-                    <a href="https://mehmetaygun.github.io/4DPLS.html">project page</a>
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/weber_2020_iros.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/pdf/1911.00764.pdf">
-                      <papertitle>Single-shot Panoptic Segmentation</papertitle>
-                    </a>
-                    <br>
-                    <strong>Mark Weber</strong>,
-                    Jonathon Luiten,
-                    Bastian Leibe
-                    <br>
-                    <em>IROS</em>, 2021
-                    <br>
-                  </p>
-                  <div class="paper" id="weber2021iros">
-                    <a href="https://arxiv.org/pdf/1911.00764.pdf">paper</a>
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/OsepFDGVT2019.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/pdf/1901.09260">
-                      <papertitle>4D Generic Video Object Proposals</papertitle>
-                    </a>
-                    <br>
-                    Aljosa Osep,
-                    Paul Voigtlaender,
-                    <strong>Mark Weber</strong>,
-                    Jonathon Luiten,
-                    Bastian Leibe
-                    <br>
-                    <em>ICRA</em>, 2020
-                    <br>
-                  </p>
-                  <div class="paper" id="weber2021iros">
-                    <a href="https://arxiv.org/pdf/1901.09260">paper</a>
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/pfeiffer19gcpr.jpg'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://arxiv.org/pdf/1906.03019">
-                      <papertitle>Visual Person Understanding Through Multi-task and Multi-dataset Learning</papertitle>
-                    </a>
-                    <br>
-                    Kilian Pfeiffer,
-                    Alexander Hermans,
-                    Istvan Sarandi,
-                    <strong>Mark Weber</strong>,
-                    Bastian Leibe
-                    <br>
-                    <em>GCPR</em>, 2019
-                    <br>
-                  </p>
-                  <div class="paper" id="pfeiffer19gcpr">
-                    <a href="https://arxiv.org/pdf/1906.03019">paper</a>
-                  </div>
-                </td>
-              </tr>
-
-            </tbody>
-          </table>
-
-          <table
-            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:100%;vertical-align:middle">
-                  <heading>Conference Workshops</heading>
-                  <p>
-                    Over the course of my PhD, I co-organized multiple workshops in the area of segmentation and
-                    tracking.
-                  </p>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-          <table
-            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/hannan2025svag.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://motchallenge.net/workshops/bmtt2025/">
-                      <papertitle>Towards Spatiotemporal Action Grounding in Videos: 8th Workshop on MOT25</papertitle>
-                    </a>
-                    <br>
-                    <em>ICCV 2025</em>
-                    <br>
-                  </p>
-                  <div class="paper" id="workshop2023cvpr">
-                    <a href="https://motchallenge.net/workshops/bmtt2025/">workshop page</a>
-                  </div>
-                </td>
-              </tr>
-
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/workshop2023cvpr.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://taodataset.org/workshop/cvpr23/">
-                      <papertitle>2nd Workshop on Tracking and Its Many Guises</papertitle>
-                    </a>
-                    <br>
-                    <em>CVPR 2023</em>
-                    <br>
-                  </p>
-                  <div class="paper" id="workshop2023cvpr">
-                    <a href="https://taodataset.org/workshop/cvpr23/">workshop page</a>
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/workshop2022cvpr.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://motchallenge.net/workshops/bmtt2022/index.html">
-                      <papertitle>How Far Can Synthetic Data Take us? -- 7th Workshop on Benchmarking Multi-Target
-                        Tracking
-                      </papertitle>
-                    </a>
-                    <br>
-                    <em>CVPR 2022</em>
-                    <br>
-                  </p>
-                  <div class="paper" id="workshop2022cvpr">
-                    <a href="https://motchallenge.net/workshops/bmtt2022/index.html">workshop page</a>
-                  </div>
-                </td>
-              </tr>
-
-              <tr>
-                <td class="tdimg" style="padding:20px;width:35%;vertical-align:center">
-                  <img src='images/workshop2021iccv.png'>
-                </td>
-                <td class="tdcontent" style="padding:20px;width:65%;vertical-align:center">
-                  <p>
-                    <a href="https://motchallenge.net/workshops/bmtt2021/">
-                      <papertitle>Segmenting and Tracking Every Point and Pixel: 6th Workshop on Benchmarking
-                        Multi-Target
-                        Tracking</papertitle>
-                    </a>
-                    <br>
-                    <em>ICCV 2021</em>
-                    <br>
-                  </p>
-                  <div class="paper" id="workshop2021iccv">
-                    <a href="https://motchallenge.net/workshops/bmtt2021/">workshop page</a>
-                  </div>
-                </td>
-              </tr>
-
-            </tbody>
-          </table>
-
-          <table
-            style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td style="padding:0px">
-                  <br>
-                  <p style="text-align:right;">Thanks to <a href="https://jonbarron.info/">Jon Barron</a> for the
-                    website template.</p>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </td>
-      </tr>
-  </table>
-
-  <script xml:space="preserve" language="JavaScript">
-    hideallbibs();
-  </script>
-
-  <!-- Google Analytics -->
-  <!-- <script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-          m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-  ga('create', 'UA-131560165-1', 'auto');
-  ga('send', 'pageview');
-</script> -->
-  <!-- End Google Analytics -->
-
+    </section>
+    <section id="highlights">
+      <h2>Research highlights</h2>
+      <article class="feature">
+        <a class="diagram" href="images/far-1.png" aria-label="Open the full-size FAR-1 diagram">
+          <img src="images/far-1.png" width="2000" height="820"
+            alt="FAR-1 processes images and video, text, depth maps, segmentation masks, camera poses and robot actions as sequences of tokens.">
+        </a>
+        <div>
+          <div class="venue">Technical report · 2026</div>
+          <h3><a href="https://arxiv.org/abs/2612.06623">FAR-1</a></h3>
+          <p>One model interprets and generates text, images, depth maps, segmentation masks and robot actions.</p>
+          <div class="links"><a href="https://arxiv.org/pdf/2612.06623">Paper</a> <a href="https://far.amazon/blog/far-1-base/">Blog post</a></div>
+        </div>
+      </article>
+      <article class="feature">
+        <a href="https://arxiv.org/pdf/2406.07550" aria-label="TiTok paper"><img src="images/yu2024an.png" alt=""></a>
+        <div>
+          <div class="venue">NeurIPS · 2024</div>
+          <h3><a href="https://arxiv.org/pdf/2406.07550">TiTok</a></h3>
+          <p>TiTok represents a 256 × 256 image with just 32 discrete tokens for reconstruction and generation.</p>
+          <div class="links"><a href="https://arxiv.org/pdf/2406.07550">Paper</a> <a href="https://yucornetto.github.io/projects/titok.html">Project page</a> <a href="https://www.golem.de/news/titok-ein-bild-braucht-40-bytes-statt-196-608-2406-186142.html">Media (German)</a></div>
+        </div>
+      </article>
+      <article class="feature">
+        <a href="https://arxiv.org/abs/2409.16211" aria-label="MaskBit paper"><img src="images/weber2024tmlr.png" alt=""></a>
+        <div>
+          <div class="venue">TMLR · 2024</div>
+          <h3><a href="https://arxiv.org/abs/2409.16211">MaskBit</a></h3>
+          <p>A masked transformer generates images from binary codes without a learned token embedding table.</p>
+          <div class="links"><a href="https://arxiv.org/abs/2409.16211">Paper</a> <a href="https://weber-mark.github.io/projects/maskbit.html">Project page</a></div>
+        </div>
+      </article>
+      <article class="feature">
+        <a href="https://arxiv.org/pdf/2102.11859.pdf" aria-label="STEP paper"><img src="images/weber_2021_step.png" alt=""></a>
+        <div>
+          <div class="venue">NeurIPS · 2021</div>
+          <h3><a href="https://arxiv.org/pdf/2102.11859.pdf">STEP</a></h3>
+          <p>A benchmark for segmenting and tracking every pixel in a video. Our STQ metric measures both segmentation quality and how consistently objects keep their identities.</p>
+          <div class="links"><a href="https://arxiv.org/pdf/2102.11859.pdf">Paper</a></div>
+        </div>
+      </article>
+    </section>
+    <section id="publications">
+      <h2>Publications</h2>
+      <h3 class="year">2026</h3>
+      <article id="far-1">
+        <a class="diagram" href="images/far-1.png" aria-label="Open the full-size FAR-1 diagram">
+          <img src="images/far-1.png" width="2000" height="820" alt="" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h4><a href="https://arxiv.org/abs/2612.06623">FAR-1: a robotics-native omni-model</a></h4>
+          <p>FAR Technical Staff (including <strong>Mark Weber</strong>)</p>
+          <div class="links"><span>Technical report</span> <a href="https://arxiv.org/pdf/2612.06623">Paper</a> <a href="https://far.amazon/blog/far-1-base/">Blog post</a></div>
+        </div>
+      </article>
+      <h3 class="year">2025</h3>
+      <article id="hannan2025arxiv">
+        <img src="images/hannan2025svag.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h4><a href="https://arxiv.org/pdf/2510.13016">SVAG-Bench: A Large-Scale Benchmark for Multi-Instance Spatio-temporal Video Action Grounding</a></h4>
+          <p>Tanveer Hannan, Shuaicong Wu, <strong>Mark Weber</strong>, Suprosanna Shit, Jindong Gu, Rajat Koner, Aljoša Ošep, Laura Leal-Taixé, Thomas Seidl</p>
+          <div class="links"><span>Preprint</span> <a href="https://arxiv.org/pdf/2510.13016">Paper</a> <a href="https://github.com/Shuaicong97/SVAGEval">Eval code</a></div>
+        </div>
+      </article>
+      <article id="nguyen2025paradox">
+        <img src="images/nguyen2025paradox.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h4><a href="https://openreview.net/pdf?id=q9r2DzPgiM">The Diashow Paradox: Stronger 3D-Aware Representations Emerge from Image Sets, Not Videos</a></h4>
+          <p>Nguyen Tien Duc, Anna Sonnweber, <strong>Mark Weber</strong>, Nikita Araslanov, Daniel Cremers</p>
+          <div class="links"><span>Structural Priors for Vision Workshop at ICCV</span> <a href="https://openreview.net/pdf?id=q9r2DzPgiM">Paper</a></div>
+        </div>
+      </article>
+      <h3 class="year">2024</h3>
+      <article id="weber2024maskbit">
+        <img src="images/weber2024tmlr.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h4><a href="https://arxiv.org/abs/2409.16211">Embedding-free Image Generation via Bit Tokens</a></h4>
+          <p><strong>Mark Weber</strong>, Lijun Yu, Xueqing Deng, Qihang Yu, Xiaohui Shen, Daniel Cremers, Liang-Chieh Chen</p>
+          <div class="links"><span>TMLR, <strong>featured &amp; reproducibility certifications</strong></span> <a href="https://arxiv.org/abs/2409.16211">Paper</a> <a href="https://weber-mark.github.io/projects/maskbit.html">Project page</a></div>
+        </div>
+      </article>
+      <article id="yu2024an">
+        <img src="images/yu2024an.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h4><a href="https://arxiv.org/pdf/2406.07550">An Image is Worth 32 Tokens for Reconstruction and Generation</a></h4>
+          <p>Qihang Yu*, <strong>Mark Weber*</strong>, Xueqing Deng, Xiaohui Shen, Daniel Cremers, Liang-Chieh Chen</p>
+          <div class="links"><span>NeurIPS</span> <a href="https://arxiv.org/pdf/2406.07550">Paper</a> <a href="https://yucornetto.github.io/projects/titok.html">Project page</a> <a href="https://www.golem.de/news/titok-ein-bild-braucht-40-bytes-statt-196-608-2406-186142.html">Media (German)</a></div>
+        </div>
+      </article>
+      <article id="yang2024eccv">
+        <img src="images/yang2024eccv.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h4><a href="https://arxiv.org/abs/2408.16478">MICDrop: Masking Image and Depth Features via Complementary Dropout for Domain-Adaptive Semantic Segmentation</a></h4>
+          <p>Linyan Yang, Lukas Hoyer, <strong>Mark Weber</strong>, Tobias Fischer, Dengxin Dai, Laura Leal-Taixé, Daniel Cremers, Mark Pollefeys, Luc Van Gool</p>
+          <div class="links"><span>ECCV</span> <a href="https://arxiv.org/abs/2408.16478">Paper</a> <a href="https://ly-muc.github.io/micdrop_project/">Project page</a></div>
+        </div>
+      </article>
+      <h3 class="year">2022</h3>
+      <article id="toker2022cvpr">
+        <img src="images/dynnet_cvpr2022.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h4><a href="https://arxiv.org/pdf/2203.12560.pdf">DynamicEarthNet: Daily Multi-Spectral Satellite Dataset for Semantic Change Segmentation</a></h4>
+          <p>Aysim Toker*, Lukas Kondmann*, <strong>Mark Weber</strong>, Marvin Eisenberger, Andrés Camero, Jingliang Hu, Ariadna Pregel Hoderlein, Çağlar Şenaras, Timothy Davis, Daniel Cremers, Giovanni Marchisio, Xiao Xiang Zhu, Laura Leal-Taixé</p>
+          <div class="links"><span>CVPR</span> <a href="https://arxiv.org/pdf/2203.12560.pdf">Paper</a> <a href="https://codalab.lisn.upsaclay.fr/competitions/2882">Project page</a></div>
+        </div>
+      </article>
+      <h3 class="year">2021</h3>
+      <article id="weberNeurIPS2021">
+        <img src="images/weber_2021_step.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h4><a href="https://arxiv.org/pdf/2102.11859.pdf">STEP: Segmenting and Tracking Every Pixel</a></h4>
+          <p><strong>Mark Weber</strong>, Jun Xie, Maxwell Collins, Yukun Zhu, Paul Voigtlaender, Hartwig Adam, Bradley Green, Andreas Geiger, Bastian Leibe, Daniel Cremers, Aljoša Ošep, Laura Leal-Taixé, Liang-Chieh Chen</p>
+          <div class="links"><span>NeurIPS Track on Datasets and Benchmarks</span> <a href="https://arxiv.org/pdf/2102.11859.pdf">Paper</a></div>
+        </div>
+      </article>
+      <article id="deeplab2_2021">
+        <img src="images/weber_2021_deeplab.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h4><a href="https://arxiv.org/pdf/2106.09748.pdf">DeepLab2: A TensorFlow Library for Deep Labeling</a></h4>
+          <p><strong>Mark Weber*</strong>, Huiyu Wang*, Siyuan Qiao*, Jun Xie, Maxwell D. Collins, Yukun Zhu, Liangzhe Yuan, Dahun Kim, Qihang Yu, Daniel Cremers, Laura Leal-Taixé, Alan L. Yuille, Florian Schroff, Hartwig Adam, Liang-Chieh Chen</p>
+          <div class="links"><span>Technical report</span> <a href="https://arxiv.org/pdf/2106.09748.pdf">Paper</a> <a href="https://github.com/google-research/deeplab2">Project page</a></div>
+        </div>
+      </article>
+      <article id="lidar2021">
+        <img src="images/ayguenCVPR21.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h4><a href="https://arxiv.org/pdf/2102.12472">4D Panoptic LiDAR Segmentation</a></h4>
+          <p>Mehmet Aygun, Aljoša Ošep, <strong>Mark Weber</strong>, Maxim Maximov, Cyrill Stachniss, Jens Behley, Laura Leal-Taixé</p>
+          <div class="links"><span>CVPR</span> <a href="https://arxiv.org/pdf/2102.12472">Paper</a> <a href="https://mehmetaygun.github.io/4DPLS.html">Project page</a></div>
+        </div>
+      </article>
+      <h3 class="year">2020</h3>
+      <article id="weber2021iros">
+        <img src="images/weber_2020_iros.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h4><a href="https://arxiv.org/pdf/1911.00764.pdf">Single-shot Panoptic Segmentation</a></h4>
+          <p><strong>Mark Weber</strong>, Jonathon Luiten, Bastian Leibe</p>
+          <div class="links"><span>IROS</span> <a href="https://arxiv.org/pdf/1911.00764.pdf">Paper</a></div>
+        </div>
+      </article>
+      <article id="osep2019">
+        <img src="images/OsepFDGVT2019.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h4><a href="https://arxiv.org/pdf/1901.09260">4D Generic Video Object Proposals</a></h4>
+          <p>Aljoša Ošep, Paul Voigtlaender, <strong>Mark Weber</strong>, Jonathon Luiten, Bastian Leibe</p>
+          <div class="links"><span>ICRA</span> <a href="https://arxiv.org/pdf/1901.09260">Paper</a></div>
+        </div>
+      </article>
+      <h3 class="year">2019</h3>
+      <article id="pfeiffer19gcpr">
+        <img src="images/pfeiffer19gcpr.jpg" alt="" loading="lazy" decoding="async">
+        <div>
+          <h4><a href="https://arxiv.org/pdf/1906.03019">Visual Person Understanding Through Multi-task and Multi-dataset Learning</a></h4>
+          <p>Kilian Pfeiffer, Alexander Hermans, Istvan Sarandi, <strong>Mark Weber</strong>, Bastian Leibe</p>
+          <div class="links"><span>GCPR</span> <a href="https://arxiv.org/pdf/1906.03019">Paper</a></div>
+        </div>
+      </article>
+    </section>
+    <section id="workshops">
+      <h2>Conference workshops</h2>
+      <article id="workshop2025iccv">
+        <img src="images/hannan2025svag.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h3><a href="https://motchallenge.net/workshops/bmtt2025/">Towards Spatiotemporal Action Grounding in Videos: 8th Workshop on MOT25</a></h3>
+          <div class="links"><span>ICCV 2025</span> <a href="https://motchallenge.net/workshops/bmtt2025/">Workshop page</a></div>
+        </div>
+      </article>
+      <article id="workshop2023cvpr">
+        <img src="images/workshop2023cvpr.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h3><a href="https://taodataset.org/workshop/cvpr23/">2nd Workshop on Tracking and Its Many Guises</a></h3>
+          <div class="links"><span>CVPR 2023</span> <a href="https://taodataset.org/workshop/cvpr23/">Workshop page</a></div>
+        </div>
+      </article>
+      <article id="workshop2022cvpr">
+        <img src="images/workshop2022cvpr.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h3><a href="https://motchallenge.net/workshops/bmtt2022/index.html">How Far Can Synthetic Data Take us? -- 7th Workshop on Benchmarking Multi-Target Tracking</a></h3>
+          <div class="links"><span>CVPR 2022</span> <a href="https://motchallenge.net/workshops/bmtt2022/index.html">Workshop page</a></div>
+        </div>
+      </article>
+      <article id="workshop2021iccv">
+        <img src="images/workshop2021iccv.png" alt="" loading="lazy" decoding="async">
+        <div>
+          <h3><a href="https://motchallenge.net/workshops/bmtt2021/">Segmenting and Tracking Every Point and Pixel: 6th Workshop on Benchmarking Multi-Target Tracking</a></h3>
+          <div class="links"><span>ICCV 2021</span> <a href="https://motchallenge.net/workshops/bmtt2021/">Workshop page</a></div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer><a href="#about">Back to top ↑</a>Original template by <a href="https://jonbarron.info/">Jon Barron</a></footer>
 </body>
-
 </html>
